@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MomentumAI – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #FF6B6B;
+      --bg: #F8F9FA;
+      --card: #FFFFFF;
+      --text: #2D3436;
+      --muted: #636E72;
+      --border: #E9ECEF;
+      --radius: 12px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    nav {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; font-weight: 700; color: #fff;
+      flex-shrink: 0;
+    }
+    nav h1 { font-size: 20px; font-weight: 700; }
+    nav a { margin-left: auto; color: var(--primary); text-decoration: none; font-size: 14px; font-weight: 500; }
+
+    .hero {
+      text-align: center;
+      padding: 52px 24px 40px;
+      background: linear-gradient(135deg, rgba(255,107,107,0.06), rgba(78,205,196,0.06));
+    }
+    .hero h2 { font-size: clamp(26px, 5vw, 38px); font-weight: 800; margin-bottom: 8px; }
+    .hero p { font-size: 15px; color: var(--muted); }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .card p, .card li {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li { margin-bottom: 6px; }
+
+    .card a { color: var(--primary); }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo-icon">M</div>
+    <h1>MomentumAI</h1>
+    <a href="index.html">← Support</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Privacy Policy</h2>
+    <p>Last updated: April 21, 2026</p>
+  </div>
+
+  <main>
+
+    <div class="card">
+      <h3>Overview</h3>
+      <p>
+        MomentumAI ("we", "our", or "us") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights regarding that data. By using the MomentumAI app, you agree to the practices described here.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Information We Collect</h3>
+      <p>We collect only what is necessary to provide the service:</p>
+      <ul>
+        <li><strong>Account data</strong> – your email address and encrypted password when you register.</li>
+        <li><strong>Task &amp; schedule data</strong> – the tasks, subtasks, priorities, and deadlines you create within the app.</li>
+        <li><strong>Availability settings</strong> – the weekly time windows you configure so the AI can schedule tasks appropriately.</li>
+        <li><strong>Calendar data</strong> – read access to your Google Calendar events, only if you choose to connect it. We use this solely to detect scheduling conflicts.</li>
+        <li><strong>Usage analytics</strong> – anonymized, aggregated data about feature usage (e.g., number of tasks created) to improve the product. This data cannot be traced back to you.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>How We Use Your Information</h3>
+      <ul>
+        <li>To create and manage your account.</li>
+        <li>To power AI task breakdown and smart scheduling features.</li>
+        <li>To sync your data across devices.</li>
+        <li>To send transactional emails (password resets, account confirmations).</li>
+        <li>To diagnose bugs and improve app performance.</li>
+      </ul>
+      <p>We do <strong>not</strong> use your data to train AI models, serve advertisements, or sell to third parties.</p>
+    </div>
+
+    <div class="card">
+      <h3>Data Storage &amp; Security</h3>
+      <p>
+        Your data is stored on secure servers provided by Supabase (PostgreSQL). All data in transit is encrypted via TLS. Passwords are hashed and never stored in plaintext.
+      </p>
+      <p>
+        We retain your data for as long as your account is active. If you delete your account, all associated data is permanently removed within 30 days.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Third-Party Services</h3>
+      <p>We use the following third-party services, each with their own privacy policies:</p>
+      <ul>
+        <li><strong>Supabase</strong> – database and authentication hosting.</li>
+        <li><strong>Google Calendar API</strong> – optional calendar integration (only if you connect it).</li>
+        <li><strong>Stripe</strong> – payment processing for subscriptions. MomentumAI never sees or stores your full card number.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Your Rights</h3>
+      <ul>
+        <li><strong>Access</strong> – request a copy of the personal data we hold about you.</li>
+        <li><strong>Correction</strong> – ask us to correct inaccurate data.</li>
+        <li><strong>Deletion</strong> – delete your account and all associated data from within the app, or by emailing us.</li>
+        <li><strong>Portability</strong> – request an export of your task data in a portable format.</li>
+      </ul>
+      <p>To exercise any of these rights, email <a href="mailto:support@momentumai.app">support@momentumai.app</a>.</p>
+    </div>
+
+    <div class="card">
+      <h3>Children's Privacy</h3>
+      <p>
+        MomentumAI is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us and we will delete it promptly.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Changes to This Policy</h3>
+      <p>
+        We may update this policy from time to time. When we do, we'll update the "last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the revised policy.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Contact</h3>
+      <p>
+        Questions about this policy? Email us at <a href="mailto:support@momentumai.app">support@momentumai.app</a>.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 MomentumAI &nbsp;·&nbsp;
+    <a href="index.html" style="color:inherit;">Support</a>
+  </footer>
+
+</body>
+</html>
