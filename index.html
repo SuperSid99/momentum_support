@@ -39,10 +39,11 @@
     .logo-icon {
       width: 40px; height: 40px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 20px; font-weight: 700; color: #fff;
+      overflow: hidden;
       flex-shrink: 0;
+    }
+    .logo-icon img {
+      width: 100%; height: 100%; object-fit: cover;
     }
     nav h1 { font-size: 20px; font-weight: 700; }
 
@@ -164,7 +165,7 @@
 <body>
 
   <nav>
-    <div class="logo-icon">M</div>
+    <div class="logo-icon"><img src="momentum_icon.png" alt="MomentumAI" /></div>
     <h1>MomentumAI</h1>
   </nav>
 
